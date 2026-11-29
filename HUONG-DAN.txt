@@ -1,0 +1,8 @@
+THIỆP NOEL v2
+Luồng: nhập pass -> sao bay -> cây thông tự vẽ -> CHẠM CÂY -> thiệp hiện ra (chạm 1 lần hiện hết chữ, chạm lần 2 đóng thiệp)
+-> TRÁI TIM HẠT ĐỎ -> CHẠM TRÁI TIM -> trái tim mờ dần, ALBUM HÌNH TRỤ 3D hiện ra
+-> vuốt ngang để xoay -> chạm vào ảnh để phóng to -> chạm lần nữa để thu về.
+1. Giải nén, mở index.html (cần có mạng để tải GSAP và font).
+2. Sửa script.js, khối CONFIG: PASSWORD, GREETING, TITLE, LETTER, CAPTION, IMAGES (ảnh trong images/), MUSIC_URL (nhạc trong music/).
+   Album hiển thị 9-16 ảnh trên vòng; nếu ít hơn 9 ảnh thì ảnh được lặp lại cho đủ vòng.
+3. Muốn gửi người khác xem trên điện thoại: đưa cả thư mục lên Netlify / GitHub Pages / Vercel.
